@@ -9,7 +9,7 @@ pgvector==0.2.5
 openai==1.17.0
 tiktoken==0.6.0
 unstructured[pdf]==0.13.2
-pypdf==4.2.0
+pypdf==7.2.0
 tenacity==8.2.3
 python-multipart==0.0.9
 json-repair==0.25.2
